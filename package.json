@@ -4,8 +4,7 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "start": "bun run src/connect2.js",
-    "aggregates": "bun run src/getAggregates.js"
+    "server": "bun run src/server.js"
   },
   "devDependencies": {
     "@types/bun": "latest"
