@@ -1,0 +1,23 @@
+{
+  "name": "stock-data",
+  "module": "src/connect.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/connect2.js",
+    "aggregates": "bun run src/getAggregates.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@massive.com/client-js": "^10.4.0",
+    "@types/node": "^25.3.2",
+    "axios": "^1.13.6",
+    "express": "^5.2.1",
+    "ws": "^8.19.0"
+  }
+}
